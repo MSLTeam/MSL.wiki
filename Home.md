@@ -1,4 +1,4 @@
-Mine Server Launcher 官方文档
+Minecraft Server Launcher 官方文档
 ====
 # 注意！！！
 部分设备（或网络）可能无法加载文档中的图片，若没有图片，您可参照文字部分（或文档底部的视频）进行操作
